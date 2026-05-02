@@ -1,0 +1,24 @@
+# Node dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+*.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Build output
+build/
+
+# Docker
+Dockerfile*
+.dockerignore
+
+# Backup git metadata
+backend/.git_old
